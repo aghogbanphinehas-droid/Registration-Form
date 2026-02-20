@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Lesson Assignment 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        <p class="subtitle">Please fill out this form with the required information</p>
+        
+        <form action="#" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="firstName">Enter Your First Name:</label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="lastName">Enter Your Last Name:</label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Enter Your Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Create a New Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <div class="form-section">
+                <label class="section-label">Account type (required)</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="accountType" value="personal" checked>
+                        <span>Personal</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="accountType" value="business">
+                        <span>Business</span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="form-section">
+                <label for="profilePic">Upload a profile picture:</label>
+                <input type="file" id="profilePic" name="profilePic" accept="image/*">
+            </div>
+            
+            <div class="form-group">
+                <label for="age">Input your age (years):</label>
+                <input type="number" id="age" name="age" min="1" max="150">
+            </div>
+            
+            <div class="form-group">
+                <label for="referral">How did you hear about us?</label>
+                <select id="referral" name="referral">
+                    <option value="" disabled selected>(select one)</option>
+                    <option value="friend">Friend</option>
+                    <option value="social">Social Media</option>
+                    <option value="search">Search Engine</option>
+                    <option value="ad">Advertisement</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="bio">Provide a bio:</label>
+                <textarea id="bio" name="bio" rows="4" placeholder="I like coding on the beach..."></textarea>
+            </div>
+            
+            <div class="form-section">
+                <a href="#" class="terms-link">Read our terms and conditions</a>
+                <label class="checkbox-label">
+                    <input type="checkbox" name="acceptTerms" required>
+                    <span>I accept the terms and conditions</span>
+                </label>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
